@@ -19,8 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
+| [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
+## Simulation
+|  |
+| ------- |
+| [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 <!---LeetCode Topics End-->
