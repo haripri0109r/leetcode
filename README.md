@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0015-3sum) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
 | [0771-jewels-and-stones](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0771-jewels-and-stones) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
 |  |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 <!---LeetCode Topics End-->
