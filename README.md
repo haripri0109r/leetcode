@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0015-3sum) |
+| [0039-combination-sum](https://github.com/haripri0109r/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/haripri0109r/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0039-combination-sum](https://github.com/haripri0109r/leetcode/tree/main/0039-combination-sum/) | Medium |
 <!---LeetCode Topics End-->
