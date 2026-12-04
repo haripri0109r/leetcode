@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/haripri0109r/leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Math
 | Problem Name | Difficulty |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/haripri0109r/leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
 | Problem Name | Difficulty |
