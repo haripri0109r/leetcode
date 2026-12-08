@@ -13,11 +13,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2097-valid-arrangement-of-pairs](https://github.com/haripri0109r/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/haripri0109r/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/haripri0109r/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0001-two-sum) |
 | [0771-jewels-and-stones](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0771-jewels-and-stones) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/haripri0109r/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/haripri0109r/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3945-digit-frequency-score](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3945-digit-frequency-score) |
 ## Two Pointers
@@ -126,4 +128,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/haripri0109r/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/haripri0109r/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/haripri0109r/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 <!---LeetCode Topics End-->
