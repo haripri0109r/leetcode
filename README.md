@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/haripri0109r/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/haripri0109r/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/haripri0109r/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0015-3sum) |
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/haripri0109r/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/haripri0109r/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
