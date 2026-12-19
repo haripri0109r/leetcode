@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/haripri0109r/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/haripri0109r/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/haripri0109r/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0015-3sum) |
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/haripri0109r/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/haripri0109r/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1844-replace-all-digits-with-characters](https://github.com/haripri0109r/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/haripri0109r/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/haripri0109r/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
