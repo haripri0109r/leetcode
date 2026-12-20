@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/haripri0109r/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/haripri0109r/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/haripri0109r/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/haripri0109r/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/haripri0109r/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/haripri0109r/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
@@ -177,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haripri0109r/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/haripri0109r/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
