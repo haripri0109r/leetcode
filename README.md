@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1844-replace-all-digits-with-characters](https://github.com/haripri0109r/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/haripri0109r/leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/haripri0109r/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/haripri0109r/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0392-is-subsequence](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0392-is-subsequence) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/haripri0109r/leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/haripri0109r/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/haripri0109r/leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Simulation
