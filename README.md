@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/haripri0109r/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/haripri0109r/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3945-digit-frequency-score](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/3945-digit-frequency-score) |
@@ -193,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/haripri0109r/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/haripri0109r/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
