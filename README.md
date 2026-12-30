@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/haripri0109r/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/haripri0109r/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/haripri0109r/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0001-two-sum) |
 | [0771-jewels-and-stones](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/haripri0109r/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/haripri0109r/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/haripri0109r/https-github.com-haripri0109r-leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1844-replace-all-digits-with-characters](https://github.com/haripri0109r/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/haripri0109r/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/haripri0109r/leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/haripri0109r/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/haripri0109r/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/haripri0109r/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/haripri0109r/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/haripri0109r/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Binary Indexed Tree
