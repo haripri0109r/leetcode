@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/haripri0109r/leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0278-first-bad-version](https://github.com/haripri0109r/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/haripri0109r/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -232,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/haripri0109r/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/haripri0109r/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
